@@ -2,6 +2,7 @@
 #ifndef __THREAD_H__
 #ifndef __THREAD_H__
 
+#include "NonCopyable.h"
 #include <pthread.h>
 #include <functional>
 
@@ -10,6 +11,7 @@ using std::function;
 using ThreadCallback = function<void()>;
 
 class Thread
+: NonCopyable
 {
 public:
 	Thread();

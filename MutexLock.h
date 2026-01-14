@@ -1,9 +1,11 @@
 #ifndef __MUTEXLOCK_H__
 #define __MUTEXLOCK_H__
 
+#include "NonCopyable.h"
 #include <pthread.h>
 
 class MutexLock
+: NonCopyable
 {
 public:
 	MutexLock();
